@@ -138,7 +138,7 @@ public class StreamDemarcator extends AbstractDemarcator {
      * Validates prerequisites for constructor arguments
      */
     private void validate(byte[] delimiterBytes) {
-        if (delimiterBytes != null && delimiterBytes.length == 0) {
+        if (delimiterBytes != null && delimiterBytes.length < 0) {
             throw new IllegalArgumentException("'delimiterBytes' is an optional argument, but when provided its length must be > 0");
         }
     }
